@@ -1,0 +1,112 @@
+.cta{
+    position: relative;
+    width: 100%;
+    min-height: 260px;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    border-radius: 24px;
+    overflow: hidden;
+    padding: 50px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-image: url("../assets/cta.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+.cta-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.cta-content{
+    position: relative;
+    z-index: 2;
+    max-width: 500px;
+}
+
+.cta-content h2{
+    color: white;
+    font-size: 48px;
+    line-height: 55px;
+}
+
+.cta-content p{
+    color: #c2c2c2;
+    font-size: 16px;
+    line-height: 28px;
+    margin-top: 18px;
+}
+
+.cta button{
+    position: relative;
+    z-index: 2;
+    width: 220px;
+    height: 58px;
+    border: none;
+    border-radius: 14px;
+    background: #ff2e2e;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cta button:hover{
+    transform: translateY(-3px);
+    background: #ff4444;
+}
+
+@media (max-width: 992px) {
+    .cta{
+        padding: 40px;
+        min-height: 220px;
+    }
+
+    .cta-content h2{
+        font-size: 38px;
+        line-height: 46px;
+    }
+
+    .cta-content p{
+        font-size: 15px;
+    }
+
+    .cta button{
+        width: 190px;
+        height: 54px;
+    }
+}
+
+@media (max-width: 600px) {
+    .cta{
+        padding: 35px 25px;
+        min-height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+        background-position: center right;
+    }
+
+    .cta-content{
+        max-width: 100%;
+    }
+
+    .cta-content h2{
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    .cta-content p{
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .cta button{
+        width: 100%;
+        max-width: 260px;
+    }
+}

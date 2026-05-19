@@ -1,0 +1,86 @@
+.header{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 90px;
+    padding: 0 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+    z-index: 1000;
+}
+
+.logo h1{
+    color: white;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.logo span{
+    color: #999;
+    font-size: 12px;
+    letter-spacing: 6px;
+}
+
+.navbar{
+    display: flex;
+    gap: 40px;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar a:hover{
+    color: #ff2e2e;
+}
+
+.test-drive-btn{
+    width: 220px;
+    height: 52px;
+    border: 1px solid #ffffff44;
+    background: transparent;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.test-drive-btn:hover{
+    background: #ff2e2e;
+    border-color: #ff2e2e;
+}
+
+@media (max-width: 700px) {
+    .header{
+        padding: 0 20px;
+    }
+
+    .navbar{
+        display: none;
+    }
+
+    .test-drive-btn{
+        width: 170px;
+        height: 45px;
+        font-size: 12px;
+    }
+
+    .logo h1{
+        font-size: 20px;
+    }
+
+    .logo span{
+        font-size: 10px;
+        letter-spacing: 4px;
+    }
+}
